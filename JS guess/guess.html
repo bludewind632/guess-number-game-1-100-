@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>猜数字游戏</title>
+        
+        <link rel = "stylesheet" href = "style.css">  <!--引入CSS-->
+    
+    </head>
+    <body>
+        <div class="container">
+            <h1>猜数字游戏</h1>
+            <p>现在有一个1~100的数字,你能猜出来吗?</p>
+            <div class="game-area">
+                <input type="number" id="guessInput" placeholder="输入你的猜测" min="1" max="100">
+                <button id="guessBtn">猜</button>
+                <button id="newGameBtn">新游戏</button>
+            </div>
+
+            <div class="info">
+                <p id="hint">等待你的第一次猜测...</p>
+                <p id="attempts">已猜次数:0</p>
+            </div>
+        </div>
+
+        <script src = "script.js"></script>  <!--引入JS-->
+    </body>
+</html>
